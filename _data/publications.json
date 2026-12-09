@@ -9,7 +9,13 @@
     "selected": true,
     "topic": "AI-RAN",
     "number": 8,
-    "links": []
+    "links": [],
+    "figure": {
+      "src": "/assets/images/publications/rio.png",
+      "alt": "RIO architecture showing model management in the Non-RT RIC and runtime monitoring and orchestration in the Near-RT RIC",
+      "width": 1556,
+      "height": 616
+    }
   },
   {
     "title": "RANPilot: Making AI Functionalities Robust to Dynamic O-RAN Reconfigurations",
@@ -29,8 +35,22 @@
       {
         "label": "Bib",
         "url": "/files/sigcomm26.bib"
+      },
+      {
+        "label": "Slides",
+        "url": "/files/RANPilot_SIGCOMM26.key"
+      },
+      {
+        "label": "Video",
+        "url": "https://www.youtube.com/watch?v=LJ35dX_XbWc"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/ranpilot-preview.webp",
+      "alt": "RANPilot Figure 1(b): proactive adaptation of AI models to O-RAN reconfiguration",
+      "width": 444,
+      "height": 190
+    }
   },
   {
     "title": "SlideLoRa: Reliable Channel Activity Monitoring across Massive Logical Channels in LoRa Networks",
@@ -51,7 +71,13 @@
         "label": "Bib",
         "url": "/files/icnp25.bib"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/slidelora.webp",
+      "alt": "SlideLoRa workflow from wireless signals to packet detection and feature recovery",
+      "width": 920,
+      "height": 265
+    }
   },
   {
     "title": "Are LoRa Logical Channels Really Orthogonal? Practically Orthogonalizing Massive Logical Channels",
@@ -75,8 +101,22 @@
       {
         "label": "Bib",
         "url": "/files/mobisys25.bib"
+      },
+      {
+        "label": "Slides",
+        "url": "/files/Canas_MobiSys25.key"
+      },
+      {
+        "label": "Video",
+        "url": "https://www.youtube.com/watch?v=gJKJIpd0_VA"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/canas-preview.webp",
+      "alt": "Canas Figure 1: ideal LoRaWAN orthogonality compared with practical inter-logical channel interference",
+      "width": 455,
+      "height": 236
+    }
   },
   {
     "title": "From Interference Mitigation to Toleration: Pathway to Practical Spatial Reuse in LPWANs",
@@ -101,7 +141,13 @@
         "label": "Bib",
         "url": "/files/mobicom25.bib"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/hydranet.webp",
+      "alt": "HydraNet spatial reuse framework comparing interference mitigation and toleration",
+      "width": 741,
+      "height": 330
+    }
   },
   {
     "title": "MoLoRa: Intelligent Mobile Antenna System for Enhanced LoRa Reception in Urban Environments",
@@ -122,7 +168,13 @@
         "label": "Bib",
         "url": "/files/sensys25.bib"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/molora.webp",
+      "alt": "Illustration of distorted radio propagation and antenna placement in an urban environment",
+      "width": 756,
+      "height": 350
+    }
   },
   {
     "title": "Revolutionizing LoRa Gateway with XGate: Scalable Concurrent Transmission across Massive Logical Channels",
@@ -146,8 +198,18 @@
       {
         "label": "Bib",
         "url": "/files/mobicom24.bib"
+      },
+      {
+        "label": "Slides",
+        "url": "/files/XGate_MobiCom24_v2.key"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/xgate.webp",
+      "alt": "XGate gateway architecture for scanning logical channels and receiving concurrent LoRa packets",
+      "width": 637,
+      "height": 331
+    }
   },
   {
     "title": "FDLoRa: Tackling Downlink-Uplink Asymmetry with Full-duplex LoRa Gateways",
@@ -167,8 +229,19 @@
       {
         "label": "Bib",
         "url": "/files/sensys24.bib"
+      },
+      {
+        "label": "Slides",
+        "url": "/files/FDLoRa_SenSys24.key"
       }
-    ]
+    ],
+    "figure": {
+      "src": "/assets/images/publications/fdlora-preview.webp",
+      "compact": true,
+      "alt": "FDLoRa Figure 1(b): concurrent downlink across multiple logical channels",
+      "width": 241,
+      "height": 164
+    }
   },
   {
     "title": "Resolving Inter-Logical Channel Interference for Large-scale LoRa Deployments",
