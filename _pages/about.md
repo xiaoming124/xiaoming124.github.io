@@ -37,7 +37,7 @@ In the past, my research advances the following directions in wireless networkin
 </div>
 </section>
 <section class="section" id="news"><h2 class="section-label">News</h2><div class="section-content"><div class="news-list">
-<div class="news-item"><time>2026.12</time><div>Our paper <em>RIO</em> is accepted by <strong>IEEE INFOCOM 2027</strong>.</div></div>
+<div class="news-item"><time>2026.12</time><div>Our paper <em>RIO</em> is accepted by <strong>IEEE INFOCOM 2027</strong> (400/2388=16.75%).</div></div>
 <div class="news-item"><time>2026.09</time><div>I'm honored to be awarded the <strong>ACM SIGBED China Doctoral Dissertation Award</strong>.</div></div>
 <div class="news-item"><time>2026.08</time><div>I'm honored to be awarded the <strong>COMP PhD Thesis Outstanding Award</strong>.</div></div>
 <div class="news-item"><time>2026.07</time><div>Our paper <em>RANPilot</em> is accepted by <strong>ACM SIGCOMM 2026</strong>.</div></div>
@@ -87,6 +87,8 @@ In the past, my research advances the following directions in wireless networkin
 2026: Publicity Co-Chair for ACM/IEEE SEC
 
 **Program Committee Member**
+
+2027: SenSys AE
 
 2026: MSN, GPC, MobiCom AE, MobiSys Demo & AE, CCS AE
 
