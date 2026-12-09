@@ -33,7 +33,9 @@ In the past, my research advances the following directions in wireless networkin
 **NextG Mobile Network (Open and AI RAN):**
 
 * AI robustness under infrastructure evolution: [(SIGCOMM'26)](https://dl.acm.org/doi/10.1145/3789240.3829146)
+
 * AI service coexistence on shared infrastructure: [(INFOCOM'27)]()
+
 * Agentic control plane development: [(Arxiv'26)](https://arxiv.org/abs/2603.18604)
 
 </div>
