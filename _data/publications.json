@@ -1,5 +1,14 @@
 [
   {
+    "title": "RIO: Towards Harmonious xApp Coexistence via Runtime Intelligence Orchestration",
+    "venue": "INFOCOM’27",
+    "authors": "Jianing Zhang, <u>Shiming Yu</u>, Kaiyan Cui, Yuanqing Zheng",
+    "year": 2027,
+    "kind": "Conference",
+    "selected": true,
+    "links": []
+  },
+  {
     "title": "RANPilot: Making AI Functionalities Robust to Dynamic O-RAN Reconfigurations",
     "venue": "SIGCOMM’26",
     "authors": "<u>Shiming Yu</u>, Leming Shen, Jianing Zhang, Xin Li, Xianjin Xia, Yuanqing Zheng, Yaxiong Xie",

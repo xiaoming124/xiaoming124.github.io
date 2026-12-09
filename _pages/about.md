@@ -32,12 +32,14 @@ In the past, my research advances the following directions in wireless networkin
 
 **NextG Mobile Network (Open and AI RAN):**
 
-* AI robustness under infrastructure evolution: [(SIGCOMM'26)]({{ '/files/RANPilot_SIGCOMM26.pdf' | relative_url }})
+* AI robustness under infrastructure evolution: [(SIGCOMM'26)](https://dl.acm.org/doi/10.1145/3789240.3829146)
+* AI service coexistence on shared infrastructure: [(INFOCOM'27)]()
 * Agentic control plane development: [(Arxiv'26)](https://arxiv.org/abs/2603.18604)
 
 </div>
 </section>
 <section class="section" id="news"><div class="section-label">NEWS</div><div class="section-content"><div class="news-list">
+<div class="news-item"><time>2026.12</time><div>Our paper <em>RIO</em> is accepted by <strong>IEEE INFOCOM 2027</strong>.</div></div>
 <div class="news-item"><time>2026.09</time><div>I'm honored to be awarded the <strong>ACM SIGBED China Doctoral Dissertation Award</strong>.</div></div>
 <div class="news-item"><time>2026.08</time><div>I'm honored to be awarded the <strong>COMP PhD Thesis Outstanding Award</strong>.</div></div>
 <div class="news-item"><time>2026.07</time><div>Our paper <em>RANPilot</em> is accepted by <strong>ACM SIGCOMM 2026</strong>.</div></div>
