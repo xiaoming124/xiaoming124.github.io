@@ -2,19 +2,25 @@
   {
     "title": "RIO: Towards Harmonious xApp Coexistence via Runtime Intelligence Orchestration",
     "venue": "INFOCOM’27",
+    "venue_full": "The 46th IEEE International Conference on Computer Communications",
     "authors": "Jianing Zhang, <u>Shiming Yu</u>, Kaiyan Cui, Yuanqing Zheng",
     "year": 2027,
     "kind": "Conference",
     "selected": true,
+    "topic": "AI-RAN",
+    "number": 8,
     "links": []
   },
   {
     "title": "RANPilot: Making AI Functionalities Robust to Dynamic O-RAN Reconfigurations",
     "venue": "SIGCOMM’26",
+    "venue_full": "The 40th ACM SIGCOMM Conference",
     "authors": "<u>Shiming Yu</u>, Leming Shen, Jianing Zhang, Xin Li, Xianjin Xia, Yuanqing Zheng, Yaxiong Xie",
     "year": 2026,
     "kind": "Conference",
     "selected": true,
+    "topic": "AI-RAN",
+    "number": 7,
     "links": [
       {
         "label": "PDF",
@@ -29,10 +35,13 @@
   {
     "title": "SlideLoRa: Reliable Channel Activity Monitoring across Massive Logical Channels in LoRa Networks",
     "venue": "ICNP’25",
+    "venue_full": "The 33rd IEEE International Conference on Network Protocols",
     "authors": "Jiamin Jiang, <u>Shiming Yu</u>, Hao Wang, Haiyang Li, Yuanqing Zheng, Lu Wang",
     "year": 2025,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 5,
     "links": [
       {
         "label": "PDF",
@@ -47,10 +56,13 @@
   {
     "title": "Are LoRa Logical Channels Really Orthogonal? Practically Orthogonalizing Massive Logical Channels",
     "venue": "MobiSys’25",
+    "venue_full": "The 23rd ACM International Conference on Mobile Systems, Applications, and Services",
     "authors": "<u>Shiming Yu</u>, Ziyue Zhang, Xianjin Xia, Yuanqing Zheng, Jiliang Wang",
     "year": 2025,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 4,
     "links": [
       {
         "label": "PDF",
@@ -69,10 +81,13 @@
   {
     "title": "From Interference Mitigation to Toleration: Pathway to Practical Spatial Reuse in LPWANs",
     "venue": "MobiCom’25",
+    "venue_full": "The 31st Annual International Conference on Mobile Computing and Networking",
     "authors": "Ruonan Li, Ziyue Zhang, Xianjin Xia, Ningning Hou, Wenchang Chai, <u>Shiming Yu</u>, Yuanqing Zheng, Tao Gu",
     "year": 2025,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 6,
     "links": [
       {
         "label": "PDF",
@@ -91,10 +106,13 @@
   {
     "title": "MoLoRa: Intelligent Mobile Antenna System for Enhanced LoRa Reception in Urban Environments",
     "venue": "SenSys’25",
+    "venue_full": "The 23rd ACM Conference on Embedded Networked Sensor Systems",
     "authors": "Ningning Hou, Yifeng Wang, Xianjin Xia, <u>Shiming Yu</u>, Yuanqing Zheng, Tao Gu",
     "year": 2025,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 3,
     "links": [
       {
         "label": "PDF",
@@ -109,10 +127,13 @@
   {
     "title": "Revolutionizing LoRa Gateway with XGate: Scalable Concurrent Transmission across Massive Logical Channels",
     "venue": "MobiCom’24",
+    "venue_full": "The 30th Annual International Conference on Mobile Computing and Networking",
     "authors": "<u>Shiming Yu</u>, Xianjin Xia, Ningning Hou, Yuanqing Zheng, Tao Gu",
     "year": 2024,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 2,
     "links": [
       {
         "label": "PDF",
@@ -131,10 +152,13 @@
   {
     "title": "FDLoRa: Tackling Downlink-Uplink Asymmetry with Full-duplex LoRa Gateways",
     "venue": "SenSys’24",
+    "venue_full": "The 22nd ACM Conference on Embedded Networked Sensor Systems",
     "authors": "<u>Shiming Yu</u>, Xianjin Xia, Ziyue Zhang, Ningning Hou, Yuanqing Zheng",
     "year": 2024,
     "kind": "Conference",
     "selected": true,
+    "topic": "LPWAN",
+    "number": 1,
     "links": [
       {
         "label": "PDF",
@@ -149,10 +173,13 @@
   {
     "title": "Resolving Inter-Logical Channel Interference for Large-scale LoRa Deployments",
     "venue": "TMC'25",
+    "venue_full": "IEEE Transactions on Mobile Computing",
     "authors": "<u>Shiming Yu</u>, Ziyue Zhang, Xianjin Xia, Yuanqing Zheng, Jiliang Wang",
     "year": 2025,
     "kind": "Journal",
     "selected": false,
+    "topic": "LPWAN",
+    "number": 3,
     "links": [
       {
         "label": "DOI",
@@ -163,10 +190,13 @@
   {
     "title": "FDLoRa: Scaling Downlink Concurrent Transmissions with Full-duplex LoRa Gateways",
     "venue": "TMC'25",
+    "venue_full": "IEEE Transactions on Mobile Computing",
     "authors": "<u>Shiming Yu</u>, Xianjin Xia, Ziyue Zhang, Ningning Hou, Yuanqing Zheng",
     "year": 2025,
     "kind": "Journal",
     "selected": false,
+    "topic": "LPWAN",
+    "number": 2,
     "links": [
       {
         "label": "DOI",
@@ -177,10 +207,13 @@
   {
     "title": "XGate: Scaling LoRa Communications to Massive Logical Channels",
     "venue": "TON'25",
+    "venue_full": "IEEE Transactions on Networking",
     "authors": "<u>Shiming Yu</u>, Xianjin Xia, Ningning Hou, Yuanqing Zheng, Tao Gu",
     "year": 2025,
     "kind": "Journal",
     "selected": false,
+    "topic": "LPWAN",
+    "number": 1,
     "links": [
       {
         "label": "DOI",

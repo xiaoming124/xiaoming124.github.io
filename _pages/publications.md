@@ -3,6 +3,17 @@ layout: profile
 title: Publications
 permalink: /publications/
 ---
-<header class="page-heading"><p class="eyebrow">RESEARCH OUTPUT</p><h1>Publications</h1><p>Wireless systems, IoT, and intelligent network infrastructure.</p></header>
-<div class="publication-filters" hidden><button class="active" data-filter="All" aria-pressed="true">All</button><button data-filter="Conference" aria-pressed="false">Conference</button><button data-filter="Journal" aria-pressed="false">Journal</button><span class="result-count" aria-live="polite"></span></div>
-{% include publication-list.html %}
+
+<section class="section" id="conference" aria-labelledby="conference-title">
+  <h2 class="section-label" id="conference-title">Conference</h2>
+  <div class="section-content">
+    {% include publication-list.html kind='Conference' %}
+  </div>
+</section>
+
+<section class="section" id="journal" aria-labelledby="journal-title">
+  <h2 class="section-label" id="journal-title">Journal</h2>
+  <div class="section-content">
+    {% include publication-list.html kind='Journal' %}
+  </div>
+</section>
