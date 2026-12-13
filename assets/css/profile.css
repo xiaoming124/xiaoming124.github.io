@@ -55,6 +55,26 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+.paper-links a.interactive-presentation {
+  --spectrum: #0087f5, #7533f6, #ef298b, #ff851b, #00b7a1;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--paper), var(--paper)) padding-box,
+    linear-gradient(90deg, var(--spectrum), var(--spectrum), #0087f5)
+      100% 50% / 200% 100% border-box;
+  line-height: 1.25;
+}
+.paper-links a.interactive-presentation:is(:hover, :focus-visible) {
+  box-shadow: 0 2px 10px rgb(106 61 224 / 22%);
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .paper-links a.interactive-presentation {
+    animation: presentation-border 3.5s linear infinite;
+  }
+}
+@keyframes presentation-border {
+  to { background-position: 0 0, 0 50%; }
+}
 @media (prefers-reduced-motion: reduce) {
   .paper-links a { transition: none; }
 }
@@ -237,4 +257,25 @@
 #publications .selected-publication-meta .paper-links a {
   min-height: var(--publication-action-height);
   padding: 4px 8px;
+}
+
+/* Wrap individual resources with the venue instead of moving the whole group. */
+.selected-publication-meta:has(.interactive-presentation) {
+  container: presentation-row / inline-size;
+  column-gap: 6px;
+}
+.selected-publication-meta .paper-links:has(.interactive-presentation) {
+  display: contents;
+}
+@container presentation-row (max-width: 666px) {
+  #publications .selected-publication-meta .paper-links a {
+    padding-inline: 5px;
+    gap: 4px;
+  }
+}
+@container presentation-row (max-width: 618px) {
+  #publications .selected-publication-meta .paper-links a,
+  #publications .venue {
+    font-size: 16px;
+  }
 }

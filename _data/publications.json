@@ -43,6 +43,10 @@
       {
         "label": "Video",
         "url": "https://www.youtube.com/watch?v=LJ35dX_XbWc"
+      },
+      {
+        "label": "Interactive Presentation",
+        "url": "/files/ranpilot/"
       }
     ],
     "figure": {
