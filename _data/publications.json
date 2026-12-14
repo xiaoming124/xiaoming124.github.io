@@ -241,6 +241,10 @@
       {
         "label": "Slides",
         "url": "/files/FDLoRa_SenSys24.key"
+      },
+      {
+        "label": "Interactive Presentation",
+        "url": "/files/fdlora/"
       }
     ],
     "figure": {
