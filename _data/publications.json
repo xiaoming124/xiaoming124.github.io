@@ -206,6 +206,10 @@
       {
         "label": "Slides",
         "url": "/files/XGate_MobiCom24_v2.key"
+      },
+      {
+        "label": "Interactive Presentation",
+        "url": "/files/xgate/"
       }
     ],
     "figure": {
