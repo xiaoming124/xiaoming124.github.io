@@ -279,3 +279,12 @@
     font-size: 16px;
   }
 }
+
+/* Fit six resources alongside the venue while allowing narrow screens to wrap. */
+@container presentation-row (max-width: 740px) {
+  #publications .selected-publication-meta:has(.paper-links > a:nth-child(6)) :is(.venue, .paper-links a) {
+    padding-inline: 4px;
+    gap: 3px;
+    font-size: 16px;
+  }
+}
