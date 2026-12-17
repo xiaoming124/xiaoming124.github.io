@@ -19,7 +19,7 @@ In the past, my research advances the following directions in wireless networkin
 
 **Open & AI RAN**
 
-I build shared infrastructure that integrates cellular radio access network and AI computing to enable ubiquitous AI services:
+Next-generation wireless infrastructure that integrates cellular radio access network and AI computing to enable ubiquitous AI services:
 
 * Robust AI-driven control and optimization in RAN operation: ([SIGCOMM ’26](https://dl.acm.org/doi/10.1145/3789240.3829146))
 * AI service coexistence on shared infrastructure: ([INFOCOM ’27]())
@@ -27,7 +27,7 @@ I build shared infrastructure that integrates cellular radio access network and 
 
 **AIoT & LPWANs**
 
-I build scalable LoRa-based IoT infrastructure that enables massive connectivity, reliable communication, and flexible downlink services:
+Scalable LoRa-based IoT infrastructure that enables massive connectivity, reliable communication, and flexible downlink services:
 
 * Software-defined gateway with auto-configuration for capacity scaling: ([MobiCom ’24](https://dl.acm.org/doi/abs/10.1145/3636534.3649375), [ToN ’25](https://ieeexplore.ieee.org/abstract/document/11003802), [ICNP ’25](https://ieeexplore.ieee.org/abstract/document/11192378))
 * Reliable communication in complex environment: ([MobiSys ’25](https://dl.acm.org/doi/abs/10.1145/3711875.3729125), [TMC ’25a](https://ieeexplore.ieee.org/abstract/document/11160677), [SenSys ’25](https://dl.acm.org/doi/abs/10.1145/3715014.3722075))
