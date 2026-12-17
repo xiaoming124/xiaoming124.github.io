@@ -13,26 +13,25 @@ I am currently a Postdoctoral Fellow at Department of Computing, [The Hong Kong 
 <h2 class="section-label">Research</h2>
 <div class="section-content research-directions" markdown="1">
 
-My research interests broadly fall under the intersection of AI, wireless technology, and wireless network infrastructure.
-The scopes include but are not limited to **AIoT**, **5G/6G Mobile Network**, **AI/ML for Networking**.
+My research interests broadly fall under the intersection of AI, wireless technology, and wireless network infrastructure. The scopes include but are not limited to **AIoT, 5G/6G Mobile Network, AI/ML for Networking**.
 
 In the past, my research advances the following directions in wireless networking:
 
-**IoT Network (LoRa, LPWAN):**
+**Open & AI RAN**
 
-* Software-defined gateway for capacity scaling: [(MobiCom'24)](https://dl.acm.org/doi/abs/10.1145/3636534.3649375), [(TON'25)](https://ieeexplore.ieee.org/abstract/document/11003802), [(ICNP'25)](https://ieeexplore.ieee.org/abstract/document/11192378)
+I build shared infrastructure that integrates cellular radio access network and AI computing to enable ubiquitous AI services:
 
-* Reliable communication in complex environment: [(MobiSys'25)](https://dl.acm.org/doi/abs/10.1145/3711875.3729125), [(TMC'25a)](https://ieeexplore.ieee.org/abstract/document/11160677), [(SenSys'25)](https://dl.acm.org/doi/abs/10.1145/3715014.3722075)
+* Robust AI-driven control and optimization in RAN operation: ([SIGCOMM ’26](https://dl.acm.org/doi/10.1145/3789240.3829146))
+* AI service coexistence on shared infrastructure: ([INFOCOM ’27]())
+* Agentic AI functionality development: ([arXiv ’26](https://arxiv.org/abs/2603.18604))
 
-* Scalable downlink for diverse functionalities: [(SenSys'24)](https://dl.acm.org/doi/abs/10.1145/3666025.3699338), [(TMC'25b)](https://ieeexplore.ieee.org/abstract/document/11008709), [(MobiCom'25)](https://dl.acm.org/doi/abs/10.1145/3680207.3723483)
+**AIoT & LPWANs**
 
-**NextG Mobile Network (Open and AI RAN):**
+I build scalable LoRa-based IoT infrastructure that enables massive connectivity, reliable communication, and flexible downlink services:
 
-* AI robustness under infrastructure evolution: [(SIGCOMM'26)](https://dl.acm.org/doi/10.1145/3789240.3829146)
-
-* AI service coexistence on shared infrastructure: [(INFOCOM'27)]()
-
-* Agentic control plane development: [(Arxiv'26)](https://arxiv.org/abs/2603.18604)
+* Software-defined gateway with auto-configuration for capacity scaling: ([MobiCom ’24](https://dl.acm.org/doi/abs/10.1145/3636534.3649375), [ToN ’25](https://ieeexplore.ieee.org/abstract/document/11003802), [ICNP ’25](https://ieeexplore.ieee.org/abstract/document/11192378))
+* Reliable communication in complex environment: ([MobiSys ’25](https://dl.acm.org/doi/abs/10.1145/3711875.3729125), [TMC ’25a](https://ieeexplore.ieee.org/abstract/document/11160677), [SenSys ’25](https://dl.acm.org/doi/abs/10.1145/3715014.3722075))
+* Scalable downlink for diverse functionalities: ([SenSys ’24](https://dl.acm.org/doi/abs/10.1145/3666025.3699338), [TMC ’25b](https://ieeexplore.ieee.org/abstract/document/11008709), [MobiCom ’25](https://dl.acm.org/doi/abs/10.1145/3680207.3723483))
 
 </div>
 </section>
